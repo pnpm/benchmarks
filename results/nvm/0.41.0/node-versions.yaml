@@ -76,3 +76,12 @@
 - cleanInstall: 2181.39
   warmStoreInstall: 1720.18
   runInProject: 47.45
+- cleanInstall: 2132.06
+  warmStoreInstall: 1866.59
+  runInProject: 56.47
+- cleanInstall: 2188.52
+  warmStoreInstall: 1942.78
+  runInProject: 57.16
+- cleanInstall: 2147.62
+  warmStoreInstall: 1799.25
+  runInProject: 56.27
