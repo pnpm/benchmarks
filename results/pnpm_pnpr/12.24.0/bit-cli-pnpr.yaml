@@ -38,3 +38,33 @@
   withWarmModules: 169
   updatedDependencies: 3462
   size: 853606247
+- firstInstall: 11579
+  repeatInstall: 21
+  withWarmCacheAndLockfile: 3924
+  withWarmCache: 4116
+  withLockfile: 8263
+  withWarmCacheAndModules: 111
+  withWarmModulesAndLockfile: 22
+  withWarmModules: 179
+  updatedDependencies: 4175
+  size: 853688308
+- firstInstall: 8638
+  repeatInstall: 22
+  withWarmCacheAndLockfile: 1642
+  withWarmCache: 1553
+  withLockfile: 6323
+  withWarmCacheAndModules: 87
+  withWarmModulesAndLockfile: 22
+  withWarmModules: 99
+  updatedDependencies: 2151
+  size: 853688308
+- firstInstall: 8598
+  repeatInstall: 21
+  withWarmCacheAndLockfile: 1391
+  withWarmCache: 1551
+  withLockfile: 6643
+  withWarmCacheAndModules: 89
+  withWarmModulesAndLockfile: 23
+  withWarmModules: 97
+  updatedDependencies: 2011
+  size: 853700596
