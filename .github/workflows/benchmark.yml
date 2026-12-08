@@ -35,8 +35,8 @@ jobs:
           persist-credentials: false
       - uses: pnpm/setup@v2
       # No `GITHUB_TOKEN` here, unlike the measuring jobs: the only thing
-      # that needs one is provisioning Yarn, whose binary comes from a
-      # GitHub release, and this job provisions pnpm alone.
+      # that needs one is provisioning Yarn and fnm, whose binaries come from
+      # GitHub releases, and this job provisions pnpm alone.
       - run: pnpm run populate-cache
       - uses: actions/cache/save@v4
         with:
@@ -83,18 +83,9 @@ jobs:
       # pins the last one, and the two disagreeing is what fails this step. An
       # exact pin moves only when the lockfile moves with it.
       - uses: pnpm/setup@v2
-      # fnm is compared against pnpm in the Node.js version management section.
-      - name: Install fnm
-        run: |
-          curl -fsSL https://github.com/Schniz/fnm/releases/latest/download/fnm-linux.zip -o /tmp/fnm.zip
-          unzip -o /tmp/fnm.zip -d /tmp/fnm
-          mkdir -p "$HOME/.local/bin"
-          install -m 755 /tmp/fnm/fnm "$HOME/.local/bin/fnm"
-          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
-          "$HOME/.local/bin/fnm" --version
-      # The token authenticates pnpm's Yarn 6 release-list request against
-      # GitHub's API, whose anonymous rate limit is shared across every job on
-      # the runner's IP.
+      # The token authenticates pnpm's release-list requests for Yarn 6 and
+      # fnm against GitHub's API, whose anonymous rate limit is shared across
+      # every job on the runner's IP.
       # A miss here is not a failure: `BENCHMARK_PNPR_CACHE` naming a
       # directory that isn't there makes the run warm the registry itself,
       # the way it did before this was split out. It costs the job time, not

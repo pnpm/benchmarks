@@ -3,6 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 import spawn from 'cross-spawn'
+import YAML from 'js-yaml'
 import pathKey from 'path-key'
 
 import { yamlText } from './benchmarkFixture.js'
@@ -14,7 +15,8 @@ import { yamlText } from './benchmarkFixture.js'
  * `pnpm self-update` does the same for pnpm itself. The benchmark uses that
  * instead of installing whatever npm package shares a manager's name — which
  * for Yarn 6 (a Rust binary published on GitHub, not npm) used to take a
- * downloader of its own.
+ * downloader of its own. fnm, which the Node.js section measures, comes from
+ * its GitHub release the same way, through `gh-release:`.
  *
  * Every manager is provisioned into a `PNPM_HOME` of its own, so its
  * executable, its packages, and the store they came from all live under the
@@ -65,6 +67,43 @@ export function provisionPackageManagers (installerPnpm, managersDirs) {
   // current Yarn line — the Rust rewrite released on GitHub.
   provision(installerPnpm, managersDirs.yarn, ['add', '--global', 'yarn@6'])
   provision(installerPnpm, managersDirs.bun, ['add', '--global', 'bun@latest'])
+  provisionFnm(installerPnpm, managersDirs.fnm)
+}
+
+/**
+ * fnm is not a package manager, but it is installed the same way: from its
+ * GitHub release, through pnpm's `gh-release:` protocol, into a pnpm home of
+ * its own.
+ *
+ * pnpm picks a release asset by the system and architecture in its name, and
+ * fnm's names don't follow that: `fnm-linux.zip` is the x64 build and
+ * `fnm-arm64.zip` the Linux arm64 one. So the assets are described in
+ * `ghReleaseTools`, which pnpm reads from the `pnpm-workspace.yaml` of the
+ * directory it runs in, not from the global configuration.
+ *
+ * nvm stays a clone (see `cloneNvm`): it is a shell script with no release
+ * assets at all, so there is nothing for `gh-release:` to download.
+ */
+function provisionFnm (installerPnpm, managersDir) {
+  const workspaceFile = path.join(managersDir, 'pnpm-workspace.yaml')
+  const workspace = fs.existsSync(workspaceFile)
+    ? YAML.load(fs.readFileSync(workspaceFile, 'utf8')) ?? {}
+    : {}
+  workspace.ghReleaseTools = {
+    'Schniz/fnm': {
+      asset: 'fnm-{{.OS}}.{{.Format}}',
+      format: 'zip',
+      replacements: { darwin: 'macos' },
+      overrides: [
+        { goos: 'linux', goarch: 'arm64', asset: 'fnm-arm64.{{.Format}}' },
+      ],
+      // fnm has one macOS build, used on both architectures, and an x64-only
+      // Windows build.
+      supported_envs: ['linux', 'darwin', 'windows/amd64'],
+    },
+  }
+  fs.writeFileSync(workspaceFile, yamlText(workspace), 'utf8')
+  provision(installerPnpm, managersDir, ['add', '--global', 'fnm@gh-release:Schniz/fnm'])
 }
 
 /**
