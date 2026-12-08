@@ -27,7 +27,7 @@ export function createEnv (managersDir) {
   const env = Object.create(process.env)
   // Every install the benchmark spawns runs under this environment, and
   // none of them has any use for the CI token — the one thing that needs
-  // it is provisioning Yarn, which builds its own environment in
+  // it is provisioning Yarn and fnm, which runs in an environment of its own in
   // `setupPackageManagers.js`. Blanked rather than deleted because the
   // object inherits from `process.env` through the prototype chain, which
   // `delete` cannot reach; an own property shadows it for the `for..in`
