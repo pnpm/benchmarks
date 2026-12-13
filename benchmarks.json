@@ -1,7 +1,7 @@
 {
-  "measuredAt": "2026-12-08T13:01:51.677Z",
-  "node": "v24.23.0",
-  "pnpr": "0.1.0-alpha.22",
+  "measuredAt": "2026-12-13T18:14:57.041Z",
+  "node": "v24.24.0",
+  "pnpr": "0.1.0-alpha.23",
   "network": {
     "roundTripMs": 50,
     "bandwidthMbps": 200
@@ -25,73 +25,73 @@
           }
         },
         "pnpm11": {
-          "version": "11.29.0",
+          "version": "11.29.1",
           "results": {
-            "firstInstall": 6593,
-            "withWarmModules": 626,
-            "withLockfile": 4352,
-            "withWarmCacheAndModules": 560,
-            "withWarmCache": 3245,
-            "withWarmCacheAndLockfile": 1703,
-            "withWarmModulesAndLockfile": 449,
-            "repeatInstall": 469,
-            "updatedDependencies": 2733
+            "firstInstall": 7634,
+            "withWarmModules": 686,
+            "withLockfile": 4706,
+            "withWarmCacheAndModules": 628,
+            "withWarmCache": 3719,
+            "withWarmCacheAndLockfile": 2094,
+            "withWarmModulesAndLockfile": 501,
+            "repeatInstall": 484,
+            "updatedDependencies": 3100
           }
         },
         "pnpm12": {
-          "version": "12.28.0",
+          "version": "12.29.0",
           "results": {
-            "firstInstall": 4129,
-            "withWarmModules": 51,
-            "withLockfile": 3094,
-            "withWarmCacheAndModules": 40,
-            "withWarmCache": 655,
-            "withWarmCacheAndLockfile": 386,
-            "withWarmModulesAndLockfile": 17,
-            "repeatInstall": 15,
-            "updatedDependencies": 794
+            "firstInstall": 4427,
+            "withWarmModules": 70,
+            "withLockfile": 3345,
+            "withWarmCacheAndModules": 43,
+            "withWarmCache": 895,
+            "withWarmCacheAndLockfile": 634,
+            "withWarmModulesAndLockfile": 20,
+            "repeatInstall": 17,
+            "updatedDependencies": 821
           }
         },
         "pnpm12_global_virtual_store": {
-          "version": "12.28.0",
+          "version": "12.29.0",
           "results": {
-            "firstInstall": 4071,
-            "withWarmModules": 3115,
-            "withLockfile": 3162,
-            "withWarmCacheAndModules": 47,
-            "withWarmCache": 460,
-            "withWarmCacheAndLockfile": 163,
-            "withWarmModulesAndLockfile": 3153,
-            "repeatInstall": 59,
-            "updatedDependencies": 756
+            "firstInstall": 4577,
+            "withWarmModules": 3414,
+            "withLockfile": 3337,
+            "withWarmCacheAndModules": 43,
+            "withWarmCache": 480,
+            "withWarmCacheAndLockfile": 188,
+            "withWarmModulesAndLockfile": 3373,
+            "repeatInstall": 58,
+            "updatedDependencies": 899
           }
         },
         "pnpm12_hoisted": {
-          "version": "12.28.0",
+          "version": "12.29.0",
           "results": {
-            "firstInstall": 4207,
-            "withWarmModules": 51,
-            "withLockfile": 3399,
-            "withWarmCacheAndModules": 41,
-            "withWarmCache": 663,
-            "withWarmCacheAndLockfile": 386,
+            "firstInstall": 4501,
+            "withWarmModules": 78,
+            "withLockfile": 3590,
+            "withWarmCacheAndModules": 37,
+            "withWarmCache": 875,
+            "withWarmCacheAndLockfile": 536,
             "withWarmModulesAndLockfile": 17,
-            "repeatInstall": 16,
-            "updatedDependencies": 977
+            "repeatInstall": 19,
+            "updatedDependencies": 1074
           }
         },
         "pnpm_pnpr": {
-          "version": "12.28.0",
+          "version": "12.29.0",
           "results": {
-            "firstInstall": 2459,
-            "withWarmModules": 47,
-            "withLockfile": 2098,
-            "withWarmCacheAndModules": 45,
-            "withWarmCache": 450,
-            "withWarmCacheAndLockfile": 413,
+            "firstInstall": 2528,
+            "withWarmModules": 83,
+            "withLockfile": 2554,
+            "withWarmCacheAndModules": 42,
+            "withWarmCache": 689,
+            "withWarmCacheAndLockfile": 649,
             "withWarmModulesAndLockfile": 18,
             "repeatInstall": 17,
-            "updatedDependencies": 747
+            "updatedDependencies": 854
           }
         },
         "yarn": {
@@ -132,7 +132,7 @@
           "results": {
             "firstInstall": 96448,
             "withWarmModules": 6184,
-            "withLockfile": 27094,
+            "withLockfile": 27058,
             "withWarmCacheAndModules": 6397,
             "withWarmCache": 23552,
             "withWarmCacheAndLockfile": 12636,
@@ -142,73 +142,73 @@
           }
         },
         "pnpm11": {
-          "version": "11.29.0",
+          "version": "11.29.1",
           "results": {
-            "firstInstall": 21284,
-            "withWarmModules": 764,
-            "withLockfile": 11046,
-            "withWarmCacheAndModules": 691,
-            "withWarmCache": 10783,
-            "withWarmCacheAndLockfile": 3168,
-            "withWarmModulesAndLockfile": 456,
-            "repeatInstall": 475,
-            "updatedDependencies": 7752
+            "firstInstall": 24902,
+            "withWarmModules": 792,
+            "withLockfile": 11650,
+            "withWarmCacheAndModules": 712,
+            "withWarmCache": 11371,
+            "withWarmCacheAndLockfile": 4630,
+            "withWarmModulesAndLockfile": 479,
+            "repeatInstall": 480,
+            "updatedDependencies": 8236
           }
         },
         "pnpm12": {
-          "version": "12.28.0",
+          "version": "12.29.0",
           "results": {
-            "firstInstall": 12531,
-            "withWarmModules": 82,
-            "withLockfile": 8621,
-            "withWarmCacheAndModules": 69,
-            "withWarmCache": 1759,
-            "withWarmCacheAndLockfile": 950,
-            "withWarmModulesAndLockfile": 20,
-            "repeatInstall": 17,
-            "updatedDependencies": 2098
+            "firstInstall": 13291,
+            "withWarmModules": 130,
+            "withLockfile": 8746,
+            "withWarmCacheAndModules": 73,
+            "withWarmCache": 2535,
+            "withWarmCacheAndLockfile": 1889,
+            "withWarmModulesAndLockfile": 19,
+            "repeatInstall": 18,
+            "updatedDependencies": 2096
           }
         },
         "pnpm12_global_virtual_store": {
-          "version": "12.28.0",
+          "version": "12.29.0",
           "results": {
-            "firstInstall": 13432,
-            "withWarmModules": 8630,
-            "withLockfile": 8601,
-            "withWarmCacheAndModules": 71,
-            "withWarmCache": 1193,
-            "withWarmCacheAndLockfile": 356,
-            "withWarmModulesAndLockfile": 8586,
-            "repeatInstall": 116,
-            "updatedDependencies": 1868
+            "firstInstall": 14355,
+            "withWarmModules": 8924,
+            "withLockfile": 8870,
+            "withWarmCacheAndModules": 82,
+            "withWarmCache": 1280,
+            "withWarmCacheAndLockfile": 540,
+            "withWarmModulesAndLockfile": 8865,
+            "repeatInstall": 124,
+            "updatedDependencies": 2182
           }
         },
         "pnpm12_hoisted": {
-          "version": "12.28.0",
+          "version": "12.29.0",
           "results": {
-            "firstInstall": 14250,
-            "withWarmModules": 84,
-            "withLockfile": 9293,
-            "withWarmCacheAndModules": 82,
-            "withWarmCache": 1774,
-            "withWarmCacheAndLockfile": 1024,
-            "withWarmModulesAndLockfile": 20,
-            "repeatInstall": 20,
-            "updatedDependencies": 2499
+            "firstInstall": 14122,
+            "withWarmModules": 157,
+            "withLockfile": 9983,
+            "withWarmCacheAndModules": 67,
+            "withWarmCache": 2723,
+            "withWarmCacheAndLockfile": 1754,
+            "withWarmModulesAndLockfile": 19,
+            "repeatInstall": 18,
+            "updatedDependencies": 3459
           }
         },
         "pnpm_pnpr": {
-          "version": "12.28.0",
+          "version": "12.29.0",
           "results": {
-            "firstInstall": 6538,
-            "withWarmModules": 125,
-            "withLockfile": 6280,
-            "withWarmCacheAndModules": 81,
-            "withWarmCache": 1046,
-            "withWarmCacheAndLockfile": 1042,
-            "withWarmModulesAndLockfile": 23,
+            "firstInstall": 7035,
+            "withWarmModules": 117,
+            "withLockfile": 6617,
+            "withWarmCacheAndModules": 59,
+            "withWarmCache": 2181,
+            "withWarmCacheAndLockfile": 1962,
+            "withWarmModulesAndLockfile": 19,
             "repeatInstall": 18,
-            "updatedDependencies": 1304
+            "updatedDependencies": 1536
           }
         },
         "yarn": {
@@ -222,7 +222,7 @@
             "withWarmCacheAndLockfile": 2015,
             "withWarmModulesAndLockfile": 10095,
             "repeatInstall": 74,
-            "updatedDependencies": 2921
+            "updatedDependencies": 2900
           }
         },
         "bun": {
@@ -249,7 +249,7 @@
           "results": {
             "firstInstall": 130570,
             "withWarmModules": 8277,
-            "withLockfile": 33989,
+            "withLockfile": 33901,
             "withWarmCacheAndModules": 8336,
             "withWarmCache": 35918,
             "withWarmCacheAndLockfile": 16776,
@@ -259,59 +259,59 @@
           }
         },
         "pnpm12": {
-          "version": "12.28.0",
+          "version": "12.29.0",
           "results": {
-            "firstInstall": 22294,
-            "withWarmModules": 98,
-            "withLockfile": 8036,
-            "withWarmCacheAndModules": 93,
-            "withWarmCache": 3535,
-            "withWarmCacheAndLockfile": 1383,
-            "withWarmModulesAndLockfile": 22,
+            "firstInstall": 23854,
+            "withWarmModules": 165,
+            "withLockfile": 8561,
+            "withWarmCacheAndModules": 85,
+            "withWarmCache": 4530,
+            "withWarmCacheAndLockfile": 2538,
+            "withWarmModulesAndLockfile": 25,
             "repeatInstall": 18,
-            "updatedDependencies": 4457
+            "updatedDependencies": 4606
           }
         },
         "pnpm12_global_virtual_store": {
-          "version": "12.28.0",
+          "version": "12.29.0",
           "results": {
-            "firstInstall": 22364,
-            "withWarmModules": 8143,
-            "withLockfile": 8095,
-            "withWarmCacheAndModules": 94,
-            "withWarmCache": 2851,
-            "withWarmCacheAndLockfile": 496,
-            "withWarmModulesAndLockfile": 8374,
-            "repeatInstall": 159,
-            "updatedDependencies": 4175
+            "firstInstall": 24564,
+            "withWarmModules": 8362,
+            "withLockfile": 8864,
+            "withWarmCacheAndModules": 84,
+            "withWarmCache": 2594,
+            "withWarmCacheAndLockfile": 730,
+            "withWarmModulesAndLockfile": 8670,
+            "repeatInstall": 172,
+            "updatedDependencies": 4927
           }
         },
         "pnpm12_hoisted": {
-          "version": "12.28.0",
+          "version": "12.29.0",
           "results": {
-            "firstInstall": 22304,
-            "withWarmModules": 104,
-            "withLockfile": 8765,
-            "withWarmCacheAndModules": 90,
-            "withWarmCache": 3658,
-            "withWarmCacheAndLockfile": 1981,
-            "withWarmModulesAndLockfile": 24,
-            "repeatInstall": 20,
-            "updatedDependencies": 4695
+            "firstInstall": 23068,
+            "withWarmModules": 146,
+            "withLockfile": 9750,
+            "withWarmCacheAndModules": 100,
+            "withWarmCache": 4370,
+            "withWarmCacheAndLockfile": 2146,
+            "withWarmModulesAndLockfile": 21,
+            "repeatInstall": 18,
+            "updatedDependencies": 6134
           }
         },
         "pnpm_pnpr": {
-          "version": "12.28.0",
+          "version": "12.29.0",
           "results": {
-            "firstInstall": 8901,
-            "withWarmModules": 92,
-            "withLockfile": 6500,
-            "withWarmCacheAndModules": 86,
-            "withWarmCache": 1607,
-            "withWarmCacheAndLockfile": 1527,
-            "withWarmModulesAndLockfile": 19,
-            "repeatInstall": 29,
-            "updatedDependencies": 1942
+            "firstInstall": 8637,
+            "withWarmModules": 154,
+            "withLockfile": 6986,
+            "withWarmCacheAndModules": 87,
+            "withWarmCache": 2908,
+            "withWarmCacheAndLockfile": 2752,
+            "withWarmModulesAndLockfile": 20,
+            "repeatInstall": 19,
+            "updatedDependencies": 2800
           }
         },
         "bun": {
@@ -336,11 +336,11 @@
     "secondary": "22",
     "managers": {
       "pnpm12": {
-        "version": "12.28.0",
+        "version": "12.29.0",
         "results": {
-          "cleanInstall": 1133.77,
-          "warmStoreInstall": 108.55,
-          "runInProject": 6.08
+          "cleanInstall": 1069.92,
+          "warmStoreInstall": 96.08,
+          "runInProject": 6.69
         }
       },
       "fnm": {
@@ -352,11 +352,11 @@
         }
       },
       "nvm": {
-        "version": "0.41.0",
+        "version": "0.42.0",
         "results": {
-          "cleanInstall": 1835.71,
-          "warmStoreInstall": 1536.47,
-          "runInProject": 45.06
+          "cleanInstall": 1970.28,
+          "warmStoreInstall": 1725.85,
+          "runInProject": 46.06
         }
       }
     }
